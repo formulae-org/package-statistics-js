@@ -1,0 +1,39 @@
+{
+	"pathStatistics"     : "Statistics",
+	"pathProbability"    : "Statistics.Probability",
+	"pathRandomVariable" : "Statistics.Random variable",
+	"pathDescriptive"    : "Statistics.Descriptive",
+
+	"nameProbability"      : "Probability",
+	"leafProbability"      : "Probability (P(A))",
+	"childProbabilityEvent": "Event",
+
+	"nameConditionalProbability"           : "Conditional probability",
+	"leafConditionalProbability"           : "Conditional probability (P(A|B))",
+	"childConditionalProbabilityEvent"     : "Event",
+	"childConditionalProbabilityCondition" : "Condition",
+
+	"nameExpectedValue"            : "Expected value",
+	"leafExpectedValue"            : "Expected value (E[X])",
+	"childExpectedValueExpression" : "Expression",
+
+	"nameVariance"            : "Variance",
+	"leafVariance"            : "Variance (Var(X))",
+	"childVarianceExpression" : "Expression",
+
+	"nameStandardDeviation"            : "Standard deviation",
+	"leafStandardDeviation"            : "Standard deviation (σ(X))",
+	"childStandardDeviationExpression" : "Expression",
+
+	"nameMean"            : "Mean",
+	"leafMean"            : "Mean (x̄)",
+	"childMeanExpression" : "Expression",
+
+	"nameMedian"            : "Median",
+	"leafMedian"            : "Median (med(X))",
+	"childMedianExpression" : "Expression",
+
+	"nameMode"            : "Mode",
+	"leafMode"            : "Mode (mode(X))",
+	"childModeExpression" : "Expression"
+}
