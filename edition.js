@@ -16,7 +16,7 @@ You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-'use strict';
+"use strict";
 
 export class StatisticsPackage extends Formulae.EditionPackage {};
 
@@ -31,9 +31,9 @@ StatisticsPackage.setEditions = function() {
 		this.messages.pathProbability, null, this.messages.leafConditionalProbability,
 		() => Expression.multipleEdition("Statistics.ConditionalProbability", 2, 0)
 	);
-
+	
 	// ─── Random variable ──────────────────────────────────────────────────────
-
+	
 	Formulae.addEdition(
 		this.messages.pathRandomVariable, null, this.messages.leafExpectedValue,
 		() => Expression.wrapperEdition("Statistics.ExpectedValue")
@@ -46,9 +46,9 @@ StatisticsPackage.setEditions = function() {
 		this.messages.pathRandomVariable, null, this.messages.leafStandardDeviation,
 		() => Expression.wrapperEdition("Statistics.StandardDeviation")
 	);
-
+	
 	// ─── Descriptive ──────────────────────────────────────────────────────────
-
+	
 	Formulae.addEdition(
 		this.messages.pathDescriptive, null, this.messages.leafMean,
 		() => Expression.wrapperEdition("Statistics.Mean")
@@ -64,3 +64,4 @@ StatisticsPackage.setEditions = function() {
 };
 
 StatisticsPackage.setActions = function() {};
+
