@@ -1,6 +1,6 @@
 # package-statistics-js
 
-Probability and statistics notation package for [Fōrmulæ](https://formulae.org) — the visual environment for **computing**, **composing**, and **conversing** with tree-structured expressions.
+Probability and statistics notation package for [Fōrmulæ](https://formulae.org) — the visual environment for **composing**, **conversing**, and **computing** with tree-structured expressions.
 
 This repository contains the source code for the **statistics package**. It provides visualization of standard probability and statistics notation.
 
